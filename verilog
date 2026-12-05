@@ -1,0 +1,26 @@
+
+# 4-bit Low-Power ALU
+
+## Overview
+This project focuses on the design of a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL.
+
+## Operations
+- Addition
+- Subtraction
+- AND
+- OR
+- XOR
+- NOT
+
+## Inputs
+- A[3:0]: First 4-bit operand
+- B[3:0]: Second 4-bit operand
+- Sel[2:0]: Operation select input
+
+## Tools and Technologies
+- Verilog HDL
+- Digital Logic Design
+- Intel Quartus Prime (planned FPGA implementation, if applicable)
+
+## Project Status
+Add your verified source code, testbench, simulation results, and circuit diagrams as the project develops.
